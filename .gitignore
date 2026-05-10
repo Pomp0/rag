@@ -1,0 +1,24 @@
+# Virtual environment
+rag-npu/
+
+# Models cache (scaricati a runtime)
+models/
+
+# Dati di test generati
+test_k8s_doc.pdf
+
+# Log di sistema
+fullscan.log
+
+# Feedback loop data (locale)
+corrections.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
